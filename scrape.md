@@ -2,8 +2,10 @@
 
 | Transaction Date | Entity | Security Name | Number of Shares | Consideration | Attachment |
 |-----------------|--------|---------------|------------------|---------------|------------|
+| <a id="PH8MZNC151FVQNZA"></a>27-Nov-2026 | ZHANG YE | SUNMOON FOOD COMPANY LIMITED | 110,000 | SGD2,341 | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/PH8MZNC151FVQNZA/912981__ZHANG%20YE%20-%20Form%201_20261127%20-%20FINAL.pdf) |
 | <a id="EFRUZQTBPC9PJKYU"></a>27-Nov-2026 | Takahashi Kenichi | JAPAN FOODS HOLDING LTD. | 35,000 | $6,280.05 | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/EFRUZQTBPC9PJKYU/912917__eFORM1V2_Final.pdf) |
 | <a id="B15SM68REY0E2QRI"></a>27-Nov-2026 | N/A | MULTIPLE | N/A | 5. | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/B15SM68REY0E2QRI/912857__Form%206_Manager.pdf) |
+| <a id="W42C7QKOY5Z6WPZV"></a>26-Nov-2026 | DATO' SERI GOOI SOON CHAI | FRENCKEN GROUP LIMITED | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/W42C7QKOY5Z6WPZV/912985__20261128Form1_GSC.pdf) |
 | <a id="ECV2E2AU98TIXPDR"></a>26-Nov-2026 | Ong Ling Ling | METRO HOLDINGS LIMITED | 845,000 shares | S$301,918.50 | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/ECV2E2AU98TIXPDR/912914__Form%203%20-%20Ong%20Ling%20Ling.pdf) |
 | <a id="OU7JTEH2HN7A2BV7"></a>26-Nov-2026 | YAFIN TANDIONO TAN | FEDERAL INT(2000) LTD | 163,100 ORDINARY SHARES | S$56,750.50 | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/OU7JTEH2HN7A2BV7/912880__Form%203%20-%20Yafin.pdf) |
 | <a id="SHIIYAM94HPZ0ZS0"></a>26-Nov-2026 | Jin Xiao Qun | NANOFILM TECHNOLOGIES INTL LTD | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/SHIIYAM94HPZ0ZS0/912875__eFORM3V2%20Mdm%20Jin.pdf) |
@@ -40,6 +42,7 @@
 | <a id="E5PBCPG91I07RS2Q"></a>24-Nov-2026 | Yong Jiunn Run | MULTIPLE | 3,045,000 | S$669,900.00 | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/E5PBCPG91I07RS2Q/912456__Form%203%20-%20YJR%20-%2020261124.pdf) |
 | <a id="HTP9ZKNH9NG55PBD"></a>24-Nov-2026 | Yong Jiunn Run | MULTIPLE | 3,045,000 | S$669,900.00 | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/HTP9ZKNH9NG55PBD/912454__Form%201%20-%20YJR%20-%2020261124%20-%20Final.pdf) |
 | <a id="FKMW8SH6PEVZKJ2O"></a>24-Nov-2026 | Takahashi Kenichi | JAPAN FOODS HOLDING LTD. | 365,000 ordinary shares | $59,268.70 | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/FKMW8SH6PEVZKJ2O/912451__eFORM1V2_Final%2024%20Nov%202026.pdf) |
+| <a id="FF559ZHPCSEPAF0X"></a>23-Nov-2026 | The Vanguard Group, Inc. | VENTURE CORPORATION LIMITED | 2,340,100 | NIL | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/FF559ZHPCSEPAF0X/912987__Venture%20Corporation%20Limited_Form%203.pdf) |
 | <a id="LS4NK0NJ6LR6QMXE"></a>23-Nov-2026 | HSBC International Trustee Limited / The Hongkong and Shanghai Banking Corporation Limited / HSBC Asia Holdings Limited / HSBC Holdings plc | HAFARY HOLDINGS LIMITED | 218,790,000 ordinary shares | SGD 140,025,600 | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/LS4NK0NJ6LR6QMXE/912782__Form3_HSBC_HafaryHoldings_PD%2023%20Nov%202026%20FINAL.pdf) |
 | <a id="RYF0JC6K8SU5AVW7"></a>23-Nov-2026 | CHU, FU-CHUAN | NERATELECOMMUNICATIONS LTD | 210,000 | SGD29,896.90 | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/RYF0JC6K8SU5AVW7/912739__eFORM1V2.pdf) |
 | <a id="HUQCQJATO683CUOS"></a>23-Nov-2026 | Michelle Liem Mei Fung | TUAN SING HOLDINGS LIMITED | 1,466,800 ordinary shares | $381,368 | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/HUQCQJATO683CUOS/912695__eFORM1V2%20-%20Mdm%20Michelle%20Liem%2025%20November%202026.pdf) |

@@ -1,5 +1,19 @@
 [
   {
+    "link": "https://links.sgx.com/1.0.0/corporate-announcements/PH8MZNC151FVQNZA/524f4bc5b3ee632a8784fb72fd8d96e86a4430b0b70204010db74603cbcc0051",
+    "dateTime": "28 Nov 2026 10:55 AM",
+    "issuerName": "SUNMOON FOOD COMPANY LIMITED",
+    "securityName": "SUNMOON FOOD COMPANY LIMITED",
+    "title": "Disclosure of Interest/ Changes in Interest of Director/ Chief Executive Officer::NOTIFICATION FROM DIRECTOR/CEO IN RESPECT OF INTERESTS IN SECURITIES",
+    "attachment": "https://links.sgx.com/1.0.0/corporate-announcements/PH8MZNC151FVQNZA/912981__ZHANG%20YE%20-%20Form%201_20261127%20-%20FINAL.pdf",
+    "formType": "Form 1",
+    "entity": "ZHANG YE",
+    "transactionDate": "27-Nov-2026",
+    "numberOfShares": "110,000",
+    "consideration": "SGD2,341",
+    "notify": 0
+  },
+  {
     "link": "https://links.sgx.com/1.0.0/corporate-announcements/EFRUZQTBPC9PJKYU/d991ee52a019b60f1d3ce0a5456c99809cda3fc168e5531261aa96e126b2e9d0",
     "dateTime": "27 Nov 2026 06:25 PM",
     "issuerName": "JAPAN FOODS HOLDING LTD.",
@@ -25,6 +39,20 @@
     "transactionDate": "27-Nov-2026",
     "numberOfShares": null,
     "consideration": "5.",
+    "notify": 0
+  },
+  {
+    "link": "https://links.sgx.com/1.0.0/corporate-announcements/W42C7QKOY5Z6WPZV/f6ca8332dd084b9af5de3c9679cac59e9abaf6b66a200f2a061bf35154c537e6",
+    "dateTime": "28 Nov 2026 12:12 PM",
+    "issuerName": "FRENCKEN GROUP LIMITED",
+    "securityName": "FRENCKEN GROUP LIMITED",
+    "title": "Disclosure of Interest/ Changes in Interest of Director/ Chief Executive Officer::Change of Director's Interest",
+    "attachment": "https://links.sgx.com/1.0.0/corporate-announcements/W42C7QKOY5Z6WPZV/912985__20261128Form1_GSC.pdf",
+    "formType": "Form 1",
+    "entity": "DATO' SERI GOOI SOON CHAI",
+    "transactionDate": "26-Nov-2026",
+    "numberOfShares": "N/A",
+    "consideration": "N/A",
     "notify": 0
   },
   {
@@ -530,6 +558,20 @@
     "numberOfShares": "365,000 ordinary shares",
     "consideration": "$59,268.70",
     "notify": 1
+  },
+  {
+    "link": "https://links.sgx.com/1.0.0/corporate-announcements/FF559ZHPCSEPAF0X/adb968217f67f94e9ccbf7ae728745e4d1a84c1724d3b2464e750b8e02c5c7ac",
+    "dateTime": "28 Nov 2026 01:49 PM",
+    "issuerName": "VENTURE CORPORATION LIMITED",
+    "securityName": "VENTURE CORPORATION LIMITED",
+    "title": "Disclosure of Interest/ Changes in Interest of Substantial Shareholder(s)/ Unitholder(s)::Becoming a Substantial Shareholder",
+    "attachment": "https://links.sgx.com/1.0.0/corporate-announcements/FF559ZHPCSEPAF0X/912987__Venture%20Corporation%20Limited_Form%203.pdf",
+    "formType": "Form 3",
+    "entity": "The Vanguard Group, Inc.",
+    "transactionDate": "23-Nov-2026",
+    "numberOfShares": "2,340,100",
+    "consideration": "NIL",
+    "notify": 0
   },
   {
     "link": "https://links.sgx.com/1.0.0/corporate-announcements/LS4NK0NJ6LR6QMXE/198f46987b62497bc96c9945488dc6fb5cb89a34efeb904fe209c8e2b5cfd733",
