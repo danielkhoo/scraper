@@ -13,6 +13,7 @@
 | <a id="CI0533BLIHT3GWX9"></a>03-Dec-2026 | Kuok Khoon Hong | WILMAR INTERNATIONAL LIMITED | N.A. | N.A. | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/CI0533BLIHT3GWX9/913442__FORM1_KKH_03.12.2026_final.pdf) |
 | <a id="0A6P2X07VUHR4OVI"></a>03-Dec-2026 | N/A | OUE REIT | N/A | 5. | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/0A6P2X07VUHR4OVI/913425__OUE%20REIT_Form_6_3%20Dec%202026.pdf) |
 | <a id="12T7SUGDDVSET4J2"></a>03-Dec-2026 | Yuen Kuan Moon | SINGTEL | 1,200,000 | NIL | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/12T7SUGDDVSET4J2/913421__Form%201%20-%20Moon%20-%2020261203%20-%20final.pdf) |
+| <a id="WYJTORA1P50R8QD8"></a>02-Dec-2026 | Alvin Lim Yee Hong | METROCON HOLDINGS LIMITED | 426,300 shares | S$89,523.00 | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/WYJTORA1P50R8QD8/913567__Form%203%20-%20Alvin%20Lim%20-%2020261202%20-%20Final.pdf) |
 | <a id="VGDXUI2SRH6LRS0L"></a>02-Dec-2026 | Ow Chio Kiat | SINGAPORE SHIPPING CORP LTD | 110,000 Ordinary Shares | S$0.295 per share | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/VGDXUI2SRH6LRS0L/913542__SSC%20-%20eFORM1V2%20-%20OCK.pdf) |
 | <a id="926CQQ9X83V2AAFD"></a>02-Dec-2026 | Edward Lee Ewe Ming | MDR  LIMITED | 130,000 | SGD4,290.00 | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/926CQQ9X83V2AAFD/913538__LEM%20-%20eFORM1V2%20-%20Final.pdf) |
 | <a id="L18IYANFVP5VT78H"></a>02-Dec-2026 | QUEK MENG TECK, DERRICK | DUTY FREE INTERNATIONALLIMITED | 55,000 | S$3,300.00 | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/L18IYANFVP5VT78H/913506__eFORM1%20DQ%2003122026.pdf) |
@@ -3186,7 +3187,6 @@
 | <a id="3KQKAT6XUH0QQ80J"></a>N/A | Sharon Tay Lee Teng | N/A | 6.Amount of consideration paid or received by Director/CEO (excluding brokerage and stamp | A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/3KQKAT6XUH0QQ80J/874591__KBG_eFORM1V2%20-%20ST.pdf) |
 | <a id="VJ6MNXU6CEFTT243"></a>N/A | Gan Shiying | MULTIPLE | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/VJ6MNXU6CEFTT243/906139__eFORM1V2%20-%20Gan%20Shiying%205%20October%202026.pdf) |
 | <a id="L3C68RL9MAHRNX7J"></a>N/A | Yeo Boon Keong | KIMLY LIMITED | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/L3C68RL9MAHRNX7J/882087__Kimly%20-%20Form%201_Yeo%20Boon%20Keong.pdf) |
-| <a id="WYJTORA1P50R8QD8"></a>N/A | N/A | METROCON HOLDINGS LIMITED | N/A | N/A | N/A |
 | <a id="0NI5EIKVQT34QH18"></a>N/A | N/A | NETLINK NBN TRUST | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/0NI5EIKVQT34QH18/910338__eFORM1V2%20-%20Tong%20Yew%20Heng%20-%2020261103%20-%20final.pdf) |
 | <a id="X924E31K4LC1B0OS"></a>N/A | N/A | WINKING STUDIOS LIMITED | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/X924E31K4LC1B0OS/910328__WKS_eFORM1%20-%20Hsu%20Ting-Yang.pdf) |
 | <a id="AN94Z9IRZAUO0PKK"></a>N/A | N/A | METASURFACE TECHNOLOGIES | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/AN94Z9IRZAUO0PKK/910378__Jee%20Wee%20Jene%20-%20Form%201%202026.11.03.pdf) |

@@ -154,6 +154,20 @@
     "notify": 1
   },
   {
+    "link": "https://links.sgx.com/1.0.0/corporate-announcements/WYJTORA1P50R8QD8/27f17983cfc9da4009f62a5d058d41511d56187392e2aed970fc929ead1fe579",
+    "dateTime": "05 Dec 2026 09:23 PM",
+    "issuerName": "METROCON HOLDINGS LIMITED",
+    "securityName": "METROCON HOLDINGS LIMITED",
+    "title": "Disclosure of Interest/ Changes in Interest of Substantial Shareholder(s)/ Unitholder(s)::Disclosure of Interest/ Changes in Interest of Substantial Shareholder",
+    "attachment": "https://links.sgx.com/1.0.0/corporate-announcements/WYJTORA1P50R8QD8/913567__Form%203%20-%20Alvin%20Lim%20-%2020261202%20-%20Final.pdf",
+    "formType": "Form 3",
+    "entity": "Alvin Lim Yee Hong",
+    "transactionDate": "02-Dec-2026",
+    "numberOfShares": "426,300 shares",
+    "consideration": "S$89,523.00",
+    "notify": 0
+  },
+  {
     "link": "https://links.sgx.com/1.0.0/corporate-announcements/VGDXUI2SRH6LRS0L/4800806e40f80fdd66376db78edd600979b2e9f074001e860f8c71164af9b940",
     "dateTime": "04 Dec 2026 06:51 PM",
     "issuerName": "SINGAPORE SHIPPING CORPORATION LIMITED",
@@ -44570,20 +44584,6 @@
     "attachment": "https://links.sgx.com/1.0.0/corporate-announcements/L3C68RL9MAHRNX7J/882087__Kimly%20-%20Form%201_Yeo%20Boon%20Keong.pdf",
     "formType": "Form 1",
     "entity": "Yeo Boon Keong",
-    "transactionDate": null,
-    "numberOfShares": null,
-    "consideration": null,
-    "notify": 0
-  },
-  {
-    "link": "https://links.sgx.com/1.0.0/corporate-announcements/WYJTORA1P50R8QD8/27f17983cfc9da4009f62a5d058d41511d56187392e2aed970fc929ead1fe579",
-    "dateTime": "05 Dec 2026 09:23 PM",
-    "issuerName": "METROCON HOLDINGS LIMITED",
-    "securityName": "METROCON HOLDINGS LIMITED",
-    "title": "Disclosure of Interest/ Changes in Interest of Substantial Shareholder(s)/ Unitholder(s)::Disclosure of Interest/ Changes in Interest of Substantial Shareholder",
-    "attachment": null,
-    "formType": null,
-    "entity": null,
     "transactionDate": null,
     "numberOfShares": null,
     "consideration": null,
