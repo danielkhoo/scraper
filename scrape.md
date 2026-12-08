@@ -2,6 +2,13 @@
 
 | Transaction Date | Entity | Security Name | Number of Shares | Consideration | Attachment |
 |-----------------|--------|---------------|------------------|---------------|------------|
+| <a id="ZDLW96YGLHRRUUFT"></a>08-Dec-2026 | ZHANG YE | SUNMOON FOOD COMPANY LIMITED | 300,000 | SGD6,600 | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/ZDLW96YGLHRRUUFT/914676__ZHANG%20YE%20-%20Form%201_20261208_FINAL.pdf) |
+| <a id="6APROYGLZCF2S72Q"></a>08-Dec-2026 | Kuok Khoon Hong | WILMAR INTERNATIONAL LIMITED | N.A. | N.A. | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/6APROYGLZCF2S72Q/914673__FORM1_KKH_08.12.2026_final.pdf) |
+| <a id="DJKWJFQPJK0LB8ED"></a>07-Dec-2026 | Tan Buan Joo | ATTIKA GROUP LTD. | 199,600 | $46,658.50 | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/DJKWJFQPJK0LB8ED/914683__eFORM1V2%20-%20Steven.07.12.2026%20-%20Final.pdf) |
+| <a id="0OJYWSY4YZRCND43"></a>07-Dec-2026 | Ong Ling Ling | METRO HOLDINGS LIMITED | 88,900 shares | S$32,004 | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/0OJYWSY4YZRCND43/914656__Form%203%20-%20Ong%20Ling%20Ling.pdf) |
+| <a id="S8LNR8TKMKXCG3JY"></a>04-Dec-2026 | Edward Lee Ewe Ming | MDR  LIMITED | 29,000 | SGD957.00 | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/S8LNR8TKMKXCG3JY/914706__LEM%20-%20eFORM1V2%20-%20Final.pdf) |
+| <a id="SCL2QQKMVD4NS2B2"></a>04-Dec-2026 | Cohen & Steers, Inc. | CENTURION ACCOMMODATION REIT | 50,400 | 51,912 SGD = 50,400 units x 1.03 SGD | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/SCL2QQKMVD4NS2B2/914665__CAREIT%20Form%203%20FINAL-CNS%2020261208.pdf) |
+| <a id="S04GJVUBQMJHMKUR"></a>04-Dec-2026 | BlackRock, Inc. | CAPITALAND ASCENDAS REIT | 220,100 | SGD 460,009.00 | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/S04GJVUBQMJHMKUR/914660__eForm3_4Dec2026_BlackRock.pdf) |
 | <a id="MKV8K88N654IO1KQ"></a>04-Dec-2026 | Ong Ling Ling | METRO HOLDINGS LIMITED | 402,800 shares | S$144,927.44 | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/MKV8K88N654IO1KQ/914636__Form%203%20-%20Ong%20Ling%20Ling.pdf) |
 | <a id="OOUCDL6HX4VRTZJN"></a>04-Dec-2026 | Goo Li Ling | ALPHA INTEGRATED REIT | 6,300 | $2,992.50 | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/OOUCDL6HX4VRTZJN/914574__20261207%20GLL_AI-REIT%20MAS%20Form%201_FINAL.pdf) |
 | <a id="CJVDX2D2IFTMSCHE"></a>04-Dec-2026 | Soo Kee Wee | IWOW TECHNOLOGY LIMITED | Not applicable. | Not applicable. | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/CJVDX2D2IFTMSCHE/914610__Form%201%20-%20SKW%202026-12-04%20Final.pdf) |
