@@ -2,8 +2,6 @@
 
 | Transaction Date | Entity | Security Name | Number of Shares | Consideration | Attachment |
 |-----------------|--------|---------------|------------------|---------------|------------|
-| <a id="LKJRG6JGJ5NZB4U0"></a>11-Dec-2026 | Great World Financial Group Pty Ltd ("GWFG") | AIMS APAC REIT | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/LKJRG6JGJ5NZB4U0/915065__FORM%203.pdf) |
-| <a id="JOBUREJMK9LFRSG0"></a>11-Dec-2026 | GEORGE WANG | AIMS APAC REIT | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/JOBUREJMK9LFRSG0/915063__FORM%201.pdf) |
 | <a id="ZDLW96YGLHRRUUFT"></a>08-Dec-2026 | ZHANG YE | SUNMOON FOOD COMPANY LIMITED | 300,000 | SGD6,600 | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/ZDLW96YGLHRRUUFT/914676__ZHANG%20YE%20-%20Form%201_20261208_FINAL.pdf) |
 | <a id="6APROYGLZCF2S72Q"></a>08-Dec-2026 | Kuok Khoon Hong | WILMAR INTERNATIONAL LIMITED | N.A. | N.A. | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/6APROYGLZCF2S72Q/914673__FORM1_KKH_08.12.2026_final.pdf) |
 | <a id="DJKWJFQPJK0LB8ED"></a>07-Dec-2026 | Tan Buan Joo | ATTIKA GROUP LTD. | 199,600 | $46,658.50 | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/DJKWJFQPJK0LB8ED/914683__eFORM1V2%20-%20Steven.07.12.2026%20-%20Final.pdf) |
@@ -3206,6 +3204,24 @@
 | <a id="T0WBQVIC8EAEJZ2A"></a>N/A | CHUA HOI TEK | TRICKLESTAR LIMITED | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/T0WBQVIC8EAEJZ2A/893639__20260618%20-%20eFORM1V2%20-%20Chua%20Hoi%20Tek.pdf) |
 | <a id="ANAUJMBNZDKPW1MF"></a>N/A | ZHANG HAIHUA | ASIA VETS HOLDINGS LTD. | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/ANAUJMBNZDKPW1MF/896719__eFORM1V2_ZHH_20260717_final.pdf) |
 | <a id="8E8M878AKN0IROVD"></a>N/A | PEK LIAN GUAN | TIONG SENG HOLDINGS LIMITED | 6.Amount of consideration paid or received by Director/CEO (excluding brokerage and stamp | A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/8E8M878AKN0IROVD/878458__eFORM1.pdf) |
+| <a id="4HCKQZXTX0B7JQOS"></a>N/A | N/A | OUE HEALTHCARE LIMITED | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/4HCKQZXTX0B7JQOS/915251__Form%203%20Lippo%20PPCF%20approved.pdf) |
+| <a id="8TU1O1JZMBJO0MIG"></a>N/A | N/A | OUE HEALTHCARE LIMITED | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/8TU1O1JZMBJO0MIG/915248__Form%203%20ASM%20PPCF%20approved.pdf) |
+| <a id="6PZIPNV9349UA5FV"></a>N/A | N/A | CAPITALAND INTEGRATED COMM TR | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/6PZIPNV9349UA5FV/915241__CICT%2020261211%20Form%203_final.pdf) |
+| <a id="SIV5CKSW2MLIFF32"></a>N/A | N/A | NERATELECOMMUNICATIONS LTD | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/SIV5CKSW2MLIFF32/915239__eFORM1V2.pdf) |
+| <a id="09YI4WKSEG01Y79N"></a>N/A | N/A | FOOD EMPIRE HOLDINGS LIMITED | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/09YI4WKSEG01Y79N/915237__Form%201%20-%20TWC.pdf) |
+| <a id="HK1S73EP8VWV7R9U"></a>N/A | N/A | FOOD EMPIRE HOLDINGS LIMITED | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/HK1S73EP8VWV7R9U/915235__Form%201%20-%20TGM.pdf) |
+| <a id="TZWOQ6D7BW6D8FU3"></a>N/A | N/A | MULTIPLE | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/TZWOQ6D7BW6D8FU3/915192__Form%201-KLM_9%20Dec.pdf) |
+| <a id="CCHAEZO24F2XTENP"></a>N/A | N/A | MULTIPLE | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/CCHAEZO24F2XTENP/915190__Form%201-KLM_2%20July.pdf) |
+| <a id="1P3TWV0TOOWWI7UQ"></a>N/A | N/A | ASPIAL CORPORATION LIMITED | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/1P3TWV0TOOWWI7UQ/915188__Form%201-KLM_6%20Sep.pdf) |
+| <a id="YNUM16JF98L03K5H"></a>N/A | N/A | MDR  LIMITED | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/YNUM16JF98L03K5H/915174__LEM%20-%20eFORM1V2%20-%20Final.pdf) |
+| <a id="9UIFJ11Y3FAE15U3"></a>N/A | N/A | TAI SIN ELECTRIC LIMITED | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/9UIFJ11Y3FAE15U3/915162__eFORM3V2-Pang%20Yoke%20Chun-20261214.pdf) |
+| <a id="4IX7A7D9C3LL2LO0"></a>N/A | N/A | TAI SIN ELECTRIC LIMITED | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/4IX7A7D9C3LL2LO0/915156__eFORM1V2-Bernard%20Lim-20261214.pdf) |
+| <a id="5UMS97KDC48MKYJ9"></a>N/A | N/A | CAPITALAND ASCENDAS REIT | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/5UMS97KDC48MKYJ9/915154__eFORM6V2%20-%20CLARML%20-%2014Dec2026.pdf) |
+| <a id="91WTJ733G2FO48EV"></a>N/A | N/A | A-SONIC AEROSPACE LIMITED | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/91WTJ733G2FO48EV/915146__eFORM1V2_14122026.pdf) |
+| <a id="CUGFRX8NS1BWXXKG"></a>N/A | N/A | HYPHENS PHARMA INTL LIMITED | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/CUGFRX8NS1BWXXKG/915141__Form%201%20-%20TKK%20-%20%2014.12.2026.pdf) |
+| <a id="HAHY3SR5X6DR5GSH"></a>N/A | N/A | ATTIKA GROUP LTD. | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/HAHY3SR5X6DR5GSH/915134__eFORM1V2%20-%20Steven.11.12.2026%20-%20Final.pdf) |
+| <a id="3LCXFSQH4K279G93"></a>N/A | N/A | VENTURE CORPORATION LIMITED | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/3LCXFSQH4K279G93/915128__Form_3_BlackRock-10.12.2026_final.pdf) |
+| <a id="2391NLMUWMOGGVBA"></a>N/A | N/A | FRENCKEN GROUP LIMITED | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/2391NLMUWMOGGVBA/915121__20261214Form1_GSC.pdf) |
 | <a id="5LFBOOT79KV0ATKJ"></a>N/A | Tay Eng Hoe | MULTIPLE | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/5LFBOOT79KV0ATKJ/878306__Form%201-Tay%20Eng%20Hoe.pdf) |
 | <a id="QTBHQ3B90SZYUIE0"></a>N/A | Teh Chooi Peng | ASIATIC GROUP (HOLDINGS) LTD | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/QTBHQ3B90SZYUIE0/900979__AGHL-eFORM1-Elaine%20Teh.pdf) |
 | <a id="M0NAFJFVDU0GDTW3"></a>N/A | Dr Chew Tuan Chiong | SASSEUR REIT | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/M0NAFJFVDU0GDTW3/911146__Form%201%20-%20Dr%20Chew%20Tuan%20Chiong.pdf) |
@@ -3225,6 +3241,8 @@
 | <a id="TQBQ9DNOC70E6YZA"></a>N/A | Sung Sze Yat Kenneth | JADASON ENTERPRISES LTD | 6.Amount of consideration paid or received by Director/CEO (excluding brokerage and stamp | A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/TQBQ9DNOC70E6YZA/878040__eFORM1_Director_SungSzeYatKenneth_11Mar2026.pdf) |
 | <a id="TZAV22O5J32X75ZV"></a>N/A | N/A | CENTURION ACCOMMODATION REIT | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/TZAV22O5J32X75ZV/914909__CAREIT%20Form%203%20FINAL-CNS%2020261211.pdf) |
 | <a id="S0T5UZD2DH94NQJT"></a>N/A | N/A | CENTURION ACCOMMODATION REIT | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/S0T5UZD2DH94NQJT/914907__eFORM3V2_final%2010Dec2026.pdf) |
+| <a id="LKJRG6JGJ5NZB4U0"></a>N/A | N/A | AIMS APAC REIT | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/LKJRG6JGJ5NZB4U0/915065__FORM%203.pdf) |
+| <a id="JOBUREJMK9LFRSG0"></a>N/A | N/A | AIMS APAC REIT | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/JOBUREJMK9LFRSG0/915063__FORM%201.pdf) |
 | <a id="78HMAGXWQG0046D5"></a>N/A | Chen Huaidan @ Celine Tang | SUNTEC REAL ESTATE INV TRUST | 6.Amount of consideration paid or received by Director/CEO (excluding brokerage and stamp | A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/78HMAGXWQG0046D5/896019__FORM%201_Celine%20Tang.pdf) |
 | <a id="O5NO9J7MA8VGUYBU"></a>N/A | N/A | TAFA HOLDING LIMITED | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/O5NO9J7MA8VGUYBU/914890__Form%203%20-%20Xu%20Rui%20-%20Listing.pdf) |
 | <a id="J2CPJO9C98LIUFTG"></a>N/A | N/A | TAFA HOLDING LIMITED | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/J2CPJO9C98LIUFTG/914888__Form%201%20-%20Man%20Yi%20-%20Listing.pdf) |
