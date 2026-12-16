@@ -2,7 +2,13 @@
 
 | Transaction Date | Entity | Security Name | Number of Shares | Consideration | Attachment |
 |-----------------|--------|---------------|------------------|---------------|------------|
+| <a id="WH6W4Z7R79W8M6R5"></a>15-Dec-2026 | Tang Ying | ALL-LINK AIR & SEA LIMITED | 130,800 Ordinary Shares | S$59,417.21 | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/WH6W4Z7R79W8M6R5/915372__ALS%20-%20Form%201%20-%20TY%20-%20Final.pdf) |
 | <a id="UI0DRN9U13CT2VQ2"></a>15-Dec-2026 | N/A | CAPITALAND ASCENDAS REIT | N/A | 5. | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/UI0DRN9U13CT2VQ2/915274__eFORM6V2%20-%20CLARML%20-%2015Dec2026.pdf) |
+| <a id="S8QW77QUQOHTP7YJ"></a>14-Dec-2026 | Zhao ZhiChao | LENDLEASE GLOBAL COMMERCIAL REIT | 7,000,000 units acquired by Zhao YingYing | S$3,920,000.00 paid by Zhao YingYing | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/S8QW77QUQOHTP7YJ/915389__eForm%203%20-%20Zhao%20ZhiChao.pdf) |
+| <a id="W27WOK3ZU6S3W16E"></a>14-Dec-2026 | Zhao YingYing | LENDLEASE GLOBAL COMMERCIAL REIT | 7,000,000 | S$3,920,000.00 | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/W27WOK3ZU6S3W16E/915387__eForm%203%20-%20Zhao%20YingYing.pdf) |
+| <a id="Q2NW38VG2ROB4BRP"></a>14-Dec-2026 | Tan Tin Yeow | XMH HOLDINGS LTD | 42,000 ordinary shares | S$9,660.00 | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/Q2NW38VG2ROB4BRP/915374__20261216%20-%20XMH_Form%201_TTY.pdf) |
+| <a id="G7UMD6F7JODFM5ZC"></a>14-Dec-2026 | Tan Boon Seng | ENVICTUS INTERNATIONAL HLDGLTD | 1,040,000 | SGD 416,000 | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/G7UMD6F7JODFM5ZC/915361__eFORM3V2_TBS.pdf) |
+| <a id="DGR8J58BDLBBKS2X"></a>14-Dec-2026 | BlackRock, Inc. | CAPITALAND INTEGRATED COMM TR | 8,074,500 | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/DGR8J58BDLBBKS2X/915357__CICT%2020261214%20Form%203_final.pdf) |
 | <a id="HFHE9O90T497PIOH"></a>14-Dec-2026 | Nik Norzrul Thani Bin N. Hassan Thani | ZICO HOLDINGS INC. | 20,000,000 | SGD1,500,000.00 | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/HFHE9O90T497PIOH/915324__Form%203%2015%20Dec%202026.pdf) |
 | <a id="2RHKBUZYD7G187JI"></a>14-Dec-2026 | KHOO THOMAS CLIVE | ZIXIN GROUP HOLDINGS LIMITED | 2,042,100 | SGD$0.022266 per share | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/2RHKBUZYD7G187JI/915283__Form%203%20-%20Khoo%20Thomas%20Clive.pdf) |
 | <a id="ZYZ1E7Y1J7V9FB7Q"></a>14-Dec-2026 | ALAN GOH KENG CHIAN / MADALINE CATHERINE TAN KIM WAH | KATRINA GROUP LTD. | NIL | NIL | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/ZYZ1E7Y1J7V9FB7Q/915280__eFORM3%20-%20AG%20and%20CT%20-%2020261215.pdf) |
