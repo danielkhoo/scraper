@@ -1,5 +1,19 @@
 [
   {
+    "link": "https://links.sgx.com/1.0.0/corporate-announcements/F6S7JREGCB9J0ZAM/2d3e4d1e3934820adc607016585aded4975495ee9c3d8c33943b10830b34ad46",
+    "dateTime": "19 Dec 2026 12:01 PM",
+    "issuerName": "SERIAL SYSTEM LTD",
+    "securityName": "SERIAL SYSTEM LTD",
+    "title": "Disclosure of Interest/ Changes in Interest of Director/ Chief Executive Officer::Disclosure of Chief Executive Officer's change in interest in securities",
+    "attachment": "https://links.sgx.com/1.0.0/corporate-announcements/F6S7JREGCB9J0ZAM/916652__eFORM1V2_DG_18DECDEC26.pdf",
+    "formType": "Form 1",
+    "entity": "GOH BAK HENG",
+    "transactionDate": "18-Dec-2026",
+    "numberOfShares": "4,050,000 SHARES",
+    "consideration": "S$246,039.80",
+    "notify": 0
+  },
+  {
     "link": "https://links.sgx.com/1.0.0/corporate-announcements/S6A3SWZ0KBP63GBH/5867cd166383047460f4dadfa3a348cccb8f1c07336c79f96a32251dddb221af",
     "dateTime": "18 Dec 2026 06:21 PM",
     "issuerName": "ASIAN MICRO HOLDINGS LIMITED",
@@ -11,7 +25,7 @@
     "transactionDate": "18-Dec-2026",
     "numberOfShares": "8,000,000",
     "consideration": "24,000",
-    "notify": 1
+    "notify": 0
   },
   {
     "link": "https://links.sgx.com/1.0.0/corporate-announcements/28TFBNOHO2M7ZI6L/762d4aa9c68828108a31753dce06dd8b16c37520a0239216302cdbf24b4f08fe",

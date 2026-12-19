@@ -2,6 +2,7 @@
 
 | Transaction Date | Entity | Security Name | Number of Shares | Consideration | Attachment |
 |-----------------|--------|---------------|------------------|---------------|------------|
+| <a id="F6S7JREGCB9J0ZAM"></a>18-Dec-2026 | GOH BAK HENG | SERIAL SYSTEM LTD | 4,050,000 SHARES | S$246,039.80 | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/F6S7JREGCB9J0ZAM/916652__eFORM1V2_DG_18DECDEC26.pdf) |
 | <a id="S6A3SWZ0KBP63GBH"></a>18-Dec-2026 | Leong Lai Heng | ASIAN MICRO HOLDINGS LTD | 8,000,000 | 24,000 | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/S6A3SWZ0KBP63GBH/916621__SL_FORM3_FINAL.pdf) |
 | <a id="28TFBNOHO2M7ZI6L"></a>17-Dec-2026 | SEAN TAN YI YANG | N/A | 21,008,000 ordinary shares & 20,283,701 Warrants | SGD500,000 | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/28TFBNOHO2M7ZI6L/916633__eFORM3_Sean_18122026_final.pdf) |
 | <a id="ZA19G835PJ8EXO5A"></a>17-Dec-2026 | MADALINE CATHERINE TAN KIM WAH | N/A | NIL | NIL | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/ZA19G835PJ8EXO5A/916631__eFORM3V2%20-%20Mrs%20Goh%20-%202026%201218.pdf) |
