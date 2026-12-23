@@ -2,14 +2,9 @@
 
 | Transaction Date | Entity | Security Name | Number of Shares | Consideration | Attachment |
 |-----------------|--------|---------------|------------------|---------------|------------|
-| <a id="WT1HMTLAI5XTWZPX"></a>22-Dec-2026 | Dr Ng Chin Siau | Q & M DENTAL GROUP (S) LIMITED | N.A | N.A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/WT1HMTLAI5XTWZPX/916891__eFORM1V2-22122026-Dr%20Ng.pdf) |
-| <a id="Z2NVRJAIATJIIHKA"></a>22-Dec-2026 | Quan Min Holdings Pte. Ltd. | Q & M DENTAL GROUP (S) LIMITED | 50,000 ordinary shares | S$22,250 | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/Z2NVRJAIATJIIHKA/916889__eFORM3V2-22122026-QMH.pdf) |
-| <a id="8MN8WR807Z4500GQ"></a>22-Dec-2026 | KUA WEN QI | ADVENTUS HOLDINGS LIMITED | 55,000,000 | 143,515.50 | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/8MN8WR807Z4500GQ/916868__eFORM3_Kua%20Wen%20Qi.pdf) |
 | <a id="XH96VQQ8REOXDEAK"></a>22-Dec-2026 | SOH CHUNG HIAN | INTRACO LIMITED | Subscription of 40 tokens with aggregate principal amount of S$486,760 (see paragraph 12 of Part III below) | S$486,760 | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/XH96VQQ8REOXDEAK/916852__eFORM1%20Soh.CH%2022%20Dec%2035A%20Series%201%20usd28.pdf) |
 | <a id="8ZT73IBHY8QU0C9B"></a>22-Dec-2026 | MAK LYE MUN | INTRACO LIMITED | Subscription of 345 tokens with aggregate principal amount of S$3,507,840 (see paragraph 12 of Part III below) | S$3,507,840 | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/8ZT73IBHY8QU0C9B/916850__eFORM1%20MLM%2022%20Dec%2035A%2028%20Series%2022%20Dec.pdf) |
 | <a id="0A9XM30ZNV6KE4A0"></a>22-Dec-2026 | N/A | NTT DC REIT | N/A | 5. | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/0A9XM30ZNV6KE4A0/916844__Form%206_2Q27%20issuance.pdf) |
-| <a id="P8QTUOV8QLXUA1BL"></a>21-Dec-2026 | GOH SI HUI VICTORIA | SERIAL SYSTEM LTD | 85,000 SHARES | S$4,845.00 | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/P8QTUOV8QLXUA1BL/916881__eFORM1V2_VG_21DEC26.pdf) |
-| <a id="8P2XVPT2MW67RK0T"></a>21-Dec-2026 | Goh Bak Heng | SERIAL ACHIEVA LIMITED | 2,500,000 SHARES | S$242,500.00 | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/8P2XVPT2MW67RK0T/916876__eFORM3V2_DG_21December2026_Final.pdf) |
 | <a id="36XW3XPOO35EAR6G"></a>21-Dec-2026 | Dr Ng Chin Siau | Q & M DENTAL GROUP (S) LIMITED | N.A | N.A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/36XW3XPOO35EAR6G/916751__eFORM1V2-21122026-Dr%20Ng.pdf) |
 | <a id="Y89NZLPPVDOXXKEB"></a>21-Dec-2026 | Quan Min Holdings Pte. Ltd. | Q & M DENTAL GROUP (S) LIMITED | 50,100 ordinary shares | S$21,042 | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/Y89NZLPPVDOXXKEB/916749__eFORM3V2-21122026-QMH.pdf) |
 | <a id="GAR27CHOJYIDZTW6"></a>21-Dec-2026 | Wong Kim Yin | SEMBCORP INDUSTRIES LTD | Vesting of 540,000 shares under awards. | N.A. | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/GAR27CHOJYIDZTW6/916739__eFORM1V2_Wong%20Kim%20Yin_211226.pdf) |
@@ -3270,6 +3265,26 @@
 | <a id="TOBJI8NO0YBHY47R"></a>N/A | N/A | DBS GROUP HOLDINGS LTD | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/TOBJI8NO0YBHY47R/_DBS%2022.09.26%20Form%203_Blackrock_final.pdf) |
 | <a id="GTZC7B7WVCFAIUYL"></a>N/A | Ong Choon Yi (Wang Junyi) | CLEARBRIDGE HEALTH LIMITED | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/GTZC7B7WVCFAIUYL/894092__eFORM1V2%20-%20Ong%20Choon%20Yi.pdf) |
 | <a id="A66L6D78611O2HN9"></a>N/A | N/A | DBS GROUP HOLDINGS LTD | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/A66L6D78611O2HN9/_DBS%2021.09.26%20Form%203_Blackrock_final.pdf) |
+| <a id="IVQ1DO6TGQ2Y49E8"></a>N/A | N/A | SERIAL SYSTEM LTD | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/IVQ1DO6TGQ2Y49E8/916997__eFORM1V2_VG_23DEC26.pdf) |
+| <a id="H7HGZAY89MYKVVV6"></a>N/A | N/A | SERIAL SYSTEM LTD | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/H7HGZAY89MYKVVV6/916995__eFORM1V2_VG_23DEC26.pdf) |
+| <a id="0QU70VL94V77UJWP"></a>N/A | N/A | Q & M DENTAL GROUP (S) LIMITED | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/0QU70VL94V77UJWP/916986__eFORM1V2-23122026-Dr%20Ng.pdf) |
+| <a id="FO1G3Y3ZPJ2NA01O"></a>N/A | N/A | Q & M DENTAL GROUP (S) LIMITED | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/FO1G3Y3ZPJ2NA01O/916984__eFORM3V2-23122026-QMH.pdf) |
+| <a id="7N3TWPHBOUTS8WAB"></a>N/A | N/A | RAFFLES EDUCATION LIMITED | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/7N3TWPHBOUTS8WAB/916974__eFORM1V2%20-%20CHS%20-%2023%20December%202026.pdf) |
+| <a id="DSSE5GZISGQPAO05"></a>N/A | N/A | CHUAN HUP HOLDINGS LIMITED | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/DSSE5GZISGQPAO05/916970__FORM3.KAIXINGUO.FINAL.23Dec2026.pdf) |
+| <a id="GNJ5MJWG753AWA9T"></a>N/A | N/A | MICRO-MECHANICS (HOLDINGS) LTD | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/GNJ5MJWG753AWA9T/916966__eFORM1V2-Kyle.pdf) |
+| <a id="M3ISPKAF2OWRUKET"></a>N/A | N/A | SINGAPORE SHIPPING CORP LTD | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/M3ISPKAF2OWRUKET/916964__SSC%20-%20eFORM1V2%20-%20OCK.pdf) |
+| <a id="5AAS267G3VS03WII"></a>N/A | N/A | SERIAL ACHIEVA LIMITED | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/5AAS267G3VS03WII/916951__eFORM3V2_DG_22December2026_Final.pdf) |
+| <a id="OQPYZYLSHGXDGQUB"></a>N/A | N/A | METRO HOLDINGS LIMITED | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/OQPYZYLSHGXDGQUB/916948__Form%203%20-%20Ong%20Ling%20Ling.pdf) |
+| <a id="MEO4A7SCLAQ8TI6M"></a>N/A | N/A | JUSTCO HOLDINGS LIMITED | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/MEO4A7SCLAQ8TI6M/916945__20261223-%20Form%201%20KWS-Final.pdf) |
+| <a id="TCSU1ITSPIS03HK0"></a>N/A | N/A | ENVICTUS INTERNATIONAL HLDGLTD | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/TCSU1ITSPIS03HK0/916943__eFORM3V2_TBS.pdf) |
+| <a id="I3VF41D9BMRBBK8U"></a>N/A | N/A | CENTURION ACCOMMODATION REIT | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/I3VF41D9BMRBBK8U/916937__CNS%20Form%203%20Final%2020261223.pdf) |
+| <a id="Y3TZFLS71B0KQSEK"></a>N/A | N/A | SOON HOCK ENTERPRISE HLDG LTD | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/Y3TZFLS71B0KQSEK/916924__eFORM1V2%20-%20Tan%20Yeow%20Khoon.pdf) |
+| <a id="QI8XX23M3TWQWDXD"></a>N/A | N/A | XMH HOLDINGS LTD | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/QI8XX23M3TWQWDXD/916919__20261223%20-%20XMH_Form%201_TTY.pdf) |
+| <a id="WT1HMTLAI5XTWZPX"></a>N/A | N/A | Q & M DENTAL GROUP (S) LIMITED | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/WT1HMTLAI5XTWZPX/916891__eFORM1V2-22122026-Dr%20Ng.pdf) |
+| <a id="Z2NVRJAIATJIIHKA"></a>N/A | N/A | Q & M DENTAL GROUP (S) LIMITED | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/Z2NVRJAIATJIIHKA/916889__eFORM3V2-22122026-QMH.pdf) |
+| <a id="P8QTUOV8QLXUA1BL"></a>N/A | N/A | SERIAL SYSTEM LTD | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/P8QTUOV8QLXUA1BL/916881__eFORM1V2_VG_21DEC26.pdf) |
+| <a id="8P2XVPT2MW67RK0T"></a>N/A | N/A | SERIAL ACHIEVA LIMITED | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/8P2XVPT2MW67RK0T/916876__eFORM3V2_DG_21December2026_Final.pdf) |
+| <a id="8MN8WR807Z4500GQ"></a>N/A | N/A | ADVENTUS HOLDINGS LIMITED | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/8MN8WR807Z4500GQ/916868__eFORM3_Kua%20Wen%20Qi.pdf) |
 | <a id="JVMS2ODQCAO38453"></a>N/A | N/A | MULTIPLE | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/JVMS2ODQCAO38453/911875__20261119%20RS%20eFORM1V2.pdf) |
 | <a id="SMDC6QI72XGLI2KG"></a>N/A | N/A | N/A | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/SMDC6QI72XGLI2KG/911938__eFORM3V2%20-%20Mrs%20Goh%20-%202026%201118.pdf) |
 | <a id="T8O7FOQZ7K5EE8SQ"></a>N/A | N/A | N/A | N/A | N/A | [PDF](https://links.sgx.com/1.0.0/corporate-announcements/T8O7FOQZ7K5EE8SQ/911936__eFORM1V2%20-%20Alan%20Goh%20-%202026%201118.pdf) |
