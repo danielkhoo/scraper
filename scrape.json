@@ -1,5 +1,19 @@
 [
   {
+    "link": "https://links.sgx.com/1.0.0/corporate-announcements/2NUW612W25XRVS7O/4f90b55e4bdb46aeadbd97561f1684a1a196b1c5603fe9f50fc507f17b7f0561",
+    "dateTime": "31 Dec 2026 02:57 PM",
+    "issuerName": "ANNICA HOLDINGS LIMITED",
+    "securityName": "ANNICA HOLDINGS LTD",
+    "title": "Disclosure of Interest/ Changes in Interest of Director/ Chief Executive Officer::Changes in Interest of Director - Sandra Liz Hon Ai Ling",
+    "attachment": "https://links.sgx.com/1.0.0/corporate-announcements/2NUW612W25XRVS7O/917375__Form%201%20Sandra%20Final.pdf",
+    "formType": "Form 1",
+    "entity": "Sandra Liz Hon Ai Ling",
+    "transactionDate": "30-Dec-2026",
+    "numberOfShares": "2,000,000",
+    "consideration": "S$20,000",
+    "notify": 0
+  },
+  {
     "link": "https://links.sgx.com/1.0.0/corporate-announcements/DM41C1O9YXD258VD/f50ce84d698472611b359cd20f637bd5afa29d7209e9ddad5d4fbfd2d263d83d",
     "dateTime": "30 Dec 2026 09:32 PM",
     "issuerName": "SUNMOON FOOD COMPANY LIMITED",
@@ -25,7 +39,7 @@
     "transactionDate": "30-Dec-2026",
     "numberOfShares": "32,000,000",
     "consideration": "Renminbi 5,603,200 (equivalent to S$1,088,000 based on an exchange rate of S$1.00 : RMB5.15)",
-    "notify": 1
+    "notify": 0
   },
   {
     "link": "https://links.sgx.com/1.0.0/corporate-announcements/WBE37VLV3FQEZI97/1d7ce09709d1c9407d509ace08e287b1f5c63782539c48f1cfdf28ef772887ac",
@@ -39,7 +53,35 @@
     "transactionDate": "30-Dec-2026",
     "numberOfShares": "32,000,000",
     "consideration": "Renminbi 5,603,200 (equivalent to S$1,088,000 based on an exchange rate of S$1.00 : RMB5.15)",
-    "notify": 1
+    "notify": 0
+  },
+  {
+    "link": "https://links.sgx.com/1.0.0/corporate-announcements/Q7533D3RL4WA1NFB/761c3cacbe652d950fe5fdb08979eef3f4d4cdc3f572b036a35d8d5aca38ebce",
+    "dateTime": "31 Dec 2026 07:20 PM",
+    "issuerName": "ENVIRO-HUB HOLDINGS LTD.",
+    "securityName": "ENVIRO-HUB HOLDINGS LTD",
+    "title": "Disclosure of Interest/ Changes in Interest of Director/ Chief Executive Officer::Change of Interest of a Director",
+    "attachment": "https://links.sgx.com/1.0.0/corporate-announcements/Q7533D3RL4WA1NFB/917414__eFORM1V2%20RN%2031%20Dec%202026%20Final.pdf",
+    "formType": "Form 1",
+    "entity": "Raymond Ng",
+    "transactionDate": "29-Dec-2026",
+    "numberOfShares": "Change from deemed interest to direct interest in 41,823,650 shares upon completion of 6 off-market purchases.",
+    "consideration": "N/A",
+    "notify": 0
+  },
+  {
+    "link": "https://links.sgx.com/1.0.0/corporate-announcements/MGQXMDZSI0336UTQ/3976dc314ce60214fabf8bf4778b8e6b20cb529c2f0dcb52f01dfa3371ae71da",
+    "dateTime": "31 Dec 2026 02:57 PM",
+    "issuerName": "ANNICA HOLDINGS LIMITED",
+    "securityName": "ANNICA HOLDINGS LTD",
+    "title": "Disclosure of Interest/ Changes in Interest of Director/ Chief Executive Officer::Changes in Interest of Director - Lim In Chong",
+    "attachment": "https://links.sgx.com/1.0.0/corporate-announcements/MGQXMDZSI0336UTQ/917373__Form%201%20Inch%20Final.pdf",
+    "formType": "Form 1",
+    "entity": "LIM IN CHONG",
+    "transactionDate": "29-Dec-2026",
+    "numberOfShares": "5,000,000",
+    "consideration": "S$50,000",
+    "notify": 0
   },
   {
     "link": "https://links.sgx.com/1.0.0/corporate-announcements/WDHH1XZHHXR27B70/339b3b5d78acab4f00ba94285f1524e9d327e74afb478d81f47ebdb79c77353c",
